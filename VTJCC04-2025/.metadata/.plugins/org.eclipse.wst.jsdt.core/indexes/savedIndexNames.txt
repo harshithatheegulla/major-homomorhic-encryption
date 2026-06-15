@@ -1,0 +1,6 @@
+INDEX VERSION 1.4+C:\Users\91955\Downloads\VTJCC21\VTJCC21\CODE\VTJCC04-2025\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1948604115.index
+619547604.index
+2013345231.index
+3757640262.index
+1315561523.index
